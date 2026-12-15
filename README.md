@@ -1,6 +1,6 @@
 # Sandbox Fellows
 
-CUNY AI Lab fellows share their Sandbox projects here. Add each project to your folder and include a short README with instructions for colleagues who want to try it.
+CUNY AI Lab fellows can share their CUNY AI Lab Sandbox projects here, adding each project to the named folder or subfolder within it accompanied by a short README with instructions for colleagues. Work here can range from user communication tools to custom model presets through to model evaluations and more. 
 
 - [Ricardo Ledan](ricardo/)
 - [Sasha Richardson](sasha/)
